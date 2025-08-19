@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-22T12:05:54 IST" name="Default suite" finished-at="2025-07-22T12:06:02 IST" duration-ms="8779">
+    <groups>
+    </groups>
+    <test started-at="2025-07-22T12:05:54 IST" name="Default test" finished-at="2025-07-22T12:06:02 IST" duration-ms="8779">
+      <class name="ApachePoi.DataProviderDemoWebshopPoi">
+        <test-method signature="register(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:ApachePoi.DataProviderDemoWebshopPoi@15bb5034]" started-at="2025-07-22T12:05:54 IST" name="register" data-provider="registerpage" finished-at="2025-07-22T12:06:02 IST" duration-ms="8090" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nik]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Bhabad]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nb@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[nb@123]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[nb@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+      </class> <!-- ApachePoi.DataProviderDemoWebshopPoi -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
